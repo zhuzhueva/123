@@ -2,7 +2,7 @@
   "name": "ch06_01_normalize",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://你的帳號.github.io/ch06_01_normalize",
+  "homepage": "https://zhuzhueva.github.io/ch06_01_normalize",
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
@@ -26,6 +26,8 @@
     "yup": "^1.7.1"
   },
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
